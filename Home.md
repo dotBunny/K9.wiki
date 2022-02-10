@@ -22,10 +22,26 @@ Currently there is a minimum version requirement of .NET 5 (Core) being present 
 Each project uses an action verb system to invoke functionality contained within its library. 
 Execution on Windows based systems can take advantage of simply using the executable:
 
-`> <Project.exe> <Action Verb> <Arguments>`
+```
+> <project.exe> <verb> [arguments]
+```
 
-Or all system flavours can utilize:
+Or all system flavors can utilize:
 
-`$ dotnet <Project DLL> <Action Verb> <Arguments>`
+```
+$ dotnet <project.dll> <verb> [arguments]
+```
 
 ## Arguments
+There are two types of arguments that are used by K9, traditional arguments and the concept of _override arguments_. Traditional arguments are processed as normally expected and respect both starting with `-` and `--`.
+
+> Internally we always use `--` for arguments
+
+An example of one of our build steps might look like this:
+```
+dotnet %K9%\K9.TeamCity.dll SetParameter --file %teamcity.build.checkoutDir%\UNITY_VERSION
+```
+_Note that the **%vars%** are replaced by our CI/CD (TeamCity)._
+
+### Override Arguments
+These are a special type of argument that a very small subset of the projects use to define a custom replacement of some sort of value specific to them. They are formatted as key-value pairs and are represented as `---<key>=<value>` when inputting via command-line arguments. 
