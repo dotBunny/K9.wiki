@@ -6,6 +6,9 @@ Each `CLI` application builds portable versions of itself which are cross-platfo
 
 > Bootstrapping and self-building of K9 are available via our companion [B4](https://github.com/dotBunny/B4) project.
 
+## .NET Requirement
+Currently there is a minimum version requirement of .NET 5 (Core) being present on systems to utilize K9, however [any newer version](https://dotnet.microsoft.com/en-us/download) should work.
+
 ## Projects
 | Projects | Description |
 | :--| --- |
@@ -14,5 +17,15 @@ Each `CLI` application builds portable versions of itself which are cross-platfo
 | [K9.Setup](https://github.com/dotBunny/K9/wiki/K9.Setup) | Useful functionality for setting up workspaces (generates p4config’s) or environment variables. |
 | [K9.TeamCity](https://github.com/dotBunny/K9/wiki/K9.TeamCity) | Tooling to generate a change list from TeamCity historical build information as well as dynamically changing parameters of build from CLI. | K9.Unity | Functionality to work directly with Unity projects. |
 | [K9.Unreal](https://github.com/dotBunny/K9/wiki/K9.Unreal) | Functionality to convert Unreal Gauntlet test results to readable data inside of TeamCity. |
+
+## Action Verbs
+Each project uses an action verb system to invoke functionality contained within its library. 
+Execution on Windows based systems can take advantage of simply using the executable:
+
+`> <Project.exe> <Action Verb> <Arguments>`
+
+Or all system flavours can utilize:
+
+`$ dotnet <Project DLL> <Action Verb> <Arguments>`
 
 ## Arguments
