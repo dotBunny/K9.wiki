@@ -16,6 +16,7 @@ Currently there is a minimum version requirement of .NET 5 (Core) being present 
 | [K9.Setup](https://github.com/dotBunny/K9/wiki/K9.Setup) | Useful functionality for setting up workspaces (generates p4config’s) or environment variables. |
 | [K9.TeamCity](https://github.com/dotBunny/K9/wiki/K9.TeamCity) | Tooling to generate a change list from TeamCity historical build information as well as dynamically changing parameters of build from CLI. | K9.Unity | Functionality to work directly with Unity projects. |
 | [K9.Unreal](https://github.com/dotBunny/K9/wiki/K9.Unreal) | Functionality to convert Unreal Gauntlet test results to readable data inside of TeamCity. |
+| [K9.Unity](https://github.com/dotBunny/K9/wiki/K9.Unity) | Functionality to work with Unity. |
 
 # Action Verbs
 Each project uses an action verb system to invoke functionality contained within its library. 
